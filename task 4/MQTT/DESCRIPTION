@@ -1,0 +1,3 @@
+A lightweight publish-subscribe protocol for IOT communication
+Works on publish-subscribe model with three main components 
+Publisher subscriber MQTT broker
